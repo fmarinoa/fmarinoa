@@ -6,7 +6,7 @@
 
 | Últimos pull requests | Últimos pushes | Últimas ramas |
 | --- | --- | --- |
-| Sin actividad reciente. | Sin actividad reciente. | Sin actividad reciente. |
+| 📝 [feat!: fromIssues returns issues as an array in the body](https://github.com/fmarinoa/error-catalog/pull/2) · 📦 [_error-catalog_](https://github.com/fmarinoa/error-catalog) · 🔀 `fmarinoa:feat/issues-array → fmarinoa:main` | Sin actividad reciente. | Sin actividad reciente. |
 
 ## 📊 GitHub Stats:
 <div align="center">
