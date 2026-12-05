@@ -6,7 +6,7 @@
 
 | Últimos pull requests | Últimos pushes | Últimas ramas |
 | --- | --- | --- |
-| 📝 [ci(infra): deploy to dev on push and to prod after approval](https://github.com/fmarinoa/offers-api/pull/2) · 📦 [_offers-api_](https://github.com/fmarinoa/offers-api) · 🔀 `fmarinoa:ci/github-environments → fmarinoa:main`<br>📝 [feat(backend): add analyzed flag and PATCH /offers](https://github.com/fmarinoa/offers-api/pull/1) · 📦 [_offers-api_](https://github.com/fmarinoa/offers-api) · 🔀 `fmarinoa:feat/offers-analyzed-flag → fmarinoa:main`<br>📝 [feat!: fromIssues returns issues as an array in the body](https://github.com/fmarinoa/error-catalog/pull/2) · 📦 [_error-catalog_](https://github.com/fmarinoa/error-catalog) · 🔀 `fmarinoa:feat/issues-array → fmarinoa:main` | 📦 [_offers-api_](https://github.com/fmarinoa/offers-api) · 🔢 **1** 🌿 `main`<br>📦 [_offers-api_](https://github.com/fmarinoa/offers-api) · 🔢 **1** 🌿 `feat/offers-analyzed-flag`<br>📦 [_error-catalog_](https://github.com/fmarinoa/error-catalog) · 🔢 **2** 🌿 `feat/issues-array` | 📦 [error-catalog](https://github.com/fmarinoa/error-catalog) · 🌿 `feat/issues-array`<br>📦 [offers-api](https://github.com/fmarinoa/offers-api) · 🌿 `ci/github-environments` |
+| 📝 [feat: export IssuesFactory and document the public types](https://github.com/fmarinoa/error-catalog/pull/3) · 📦 [_error-catalog_](https://github.com/fmarinoa/error-catalog) · 🔀 `fmarinoa:feat/issues-factory-type → fmarinoa:main`<br>📝 [ci(infra): deploy to dev on push and to prod after approval](https://github.com/fmarinoa/offers-api/pull/2) · 📦 [_offers-api_](https://github.com/fmarinoa/offers-api) · 🔀 `fmarinoa:ci/github-environments → fmarinoa:main`<br>📝 [feat(backend): add analyzed flag and PATCH /offers](https://github.com/fmarinoa/offers-api/pull/1) · 📦 [_offers-api_](https://github.com/fmarinoa/offers-api) · 🔀 `fmarinoa:feat/offers-analyzed-flag → fmarinoa:main` | 📦 [_offers-api_](https://github.com/fmarinoa/offers-api) · 🔢 **1** 🌿 `main`<br>📦 [_offers-api_](https://github.com/fmarinoa/offers-api) · 🔢 **1** 🌿 `feat/offers-analyzed-flag`<br>📦 [_error-catalog_](https://github.com/fmarinoa/error-catalog) · 🔢 **2** 🌿 `feat/issues-array` | 📦 [error-catalog](https://github.com/fmarinoa/error-catalog) · 🌿 `feat/issues-array`<br>📦 [offers-api](https://github.com/fmarinoa/offers-api) · 🌿 `ci/github-environments` |
 
 ## 📊 GitHub Stats:
 <div align="center">
@@ -14,7 +14,7 @@
 </div>
 
 ## 🏆 GitHub Trophies
-![](![](https://trophygithubreadmelang.cybee.dpdns.org?username=fmarinoa&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4))
+![](https://trophygithubreadmelang.cybee.dpdns.org?username=fmarinoa&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/franco-mariño-2a289620a/) [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUuMyAxNS4zIDAgMDEwIDIwIDE1LjMgMTUuMyAwIDAxMC0yMCIvPjwvc3ZnPgo=)](https://portfolio.francomarino.dev)
